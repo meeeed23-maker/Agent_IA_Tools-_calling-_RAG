@@ -63,7 +63,7 @@ Vectorisation avec le modèle multilingue paraphrase-multilingual-MiniLM-L12-v2.
 
 Recherche par similarité cosinus pour trouver les passages les plus pertinents.
 
-🚀 Installation et Utilisation
+🚀 Installation et Utilisation:
 Prérequis
 Python 3.10 ou supérieur.
 

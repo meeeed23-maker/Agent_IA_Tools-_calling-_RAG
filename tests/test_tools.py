@@ -5,7 +5,7 @@ SRC_DIR = str(Path(__file__).resolve().parents[1] / "src")
 if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 from tools import calculer, CALCULATRICE, convertir_unite
-
+'''
 print(convertir_unite(
     valeur=42,
     de="km",
@@ -39,4 +39,18 @@ except ValueError as e:
     print("Test 7 (erreur attendue - ValueError):", e)
 
 print("\nVérification de l'outil Gemini :")
-print(CALCULATRICE)
+print(CALCULATRICE) '''
+def test_calculatrice_addition():
+    assert calculer("10 + 5") == 15
+
+def test_calculatrice_multiplication():
+    assert calculer("10 * 5") == 50
+
+def test_division_par_zero():
+    # On vérifie que l'erreur est bien levée
+    with pytest.raises(ZeroDivisionError):
+        calculer("10 / 0")
+
+def test_conversion_impossible():
+    resultat = convertir_unite(valeur=10, de="km", vers="dollar")
+    assert "erreur" in resultat

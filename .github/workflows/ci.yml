@@ -30,4 +30,4 @@ jobs:
           # On injecte une fausse clé pour éviter les erreurs au démarrage
           GEMINI_API_KEY: "fausse_cle_pour_les_tests"
         run: |
-          pytest test/ -v
+          pytest tests/ -v

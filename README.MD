@@ -1,6 +1,6 @@
+[![Python CI - Tests de l'Agent IA](https://github.com/meeeed23-maker/Agent_IA_Tools-_calling-_RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/meeeed23-maker/Agent_IA_Tools-_calling-_RAG/actions/workflows/ci.yml)
 
 
-![CI/CD](https://github.com/meeeed23-maker/Cr-ation-d-un-Agent-IA-avec-Tools-calling-et-RAG.git/actions/workflows/ci.yml/badge.svg)
 
 
 ## 📝 Description

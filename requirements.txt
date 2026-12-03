@@ -1,0 +1,9 @@
+google-genai
+requests
+tenacity
+pydantic
+python-dotenv
+sentence-transformers
+numpy
+pypdf
+pytest

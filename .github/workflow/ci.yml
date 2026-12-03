@@ -1,0 +1,33 @@
+name: Python CI - Tests de l'Agent IA
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Récupérer le code (Checkout)
+        uses: actions/checkout@v4
+
+      - name: 2. Installer Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: 'pip' # Accélère les prochaines exécutions
+
+      - name: 3. Installer les dépendances
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 4. Lancer les tests avec pytest
+        env:
+          # On injecte une fausse clé pour éviter les erreurs au démarrage
+          GEMINI_API_KEY: "fausse_cle_pour_les_tests"
+        run: |
+          pytest test/ -v

@@ -1,3 +1,7 @@
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Gemini](https://img.shields.io/badge/LLM-Gemini-orange)
+
 [![Python CI - Tests de l'Agent IA](https://github.com/meeeed23-maker/Agent_IA_Tools-_calling-_RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/meeeed23-maker/Agent_IA_Tools-_calling-_RAG/actions/workflows/ci.yml)
 
 
